@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 57%;
+    height: 70%;
+    background-image: url("https://i.pinimg.com/1200x/2a/4d/38/2a4d38d256e491ec889b0eaf80a86ff1.jpg");
+    background-size: cover;
+    position: relative;
+}
+#contain {
+    width: 100%;
+    text-align: center;
+}
+#child {
+    width: 300px;
+    background-color: rgb(238, 238, 244);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgb(171, 170, 179);
+    text-align: center;
+}
+#child img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+#child h2 {
+    margin: 15px 0 8px;
+    color: #8b4513;
+}
+#child p {
+    padding: 0 10px 15px;
+    color: #10000b;
+}
+#main h1 {
+    font-family: 'Cinzel Decorative', cursive;
+    font-size: 55px;
+    text-align: center;
+    color: #ffdf91;
+}
+#child button {
+    background-color: rgb(100, 209, 252);
+color: white;
+padding: 8px 18px;
+border: none;
+border-radius: 10px;
+font-size: 13px;
+font-weight: bold;
+cursor: pointer;
+margin: 0 auto;
+display: block;
+
+}
